@@ -1,0 +1,13 @@
+{
+  "name": "scabera-account-brief",
+  "version": "0.6.4",
+  "private": true,
+  "description": "Account Brief by Scabera. Monitor companies and prepare leadership briefs on your own server.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "engines": { "node": ">=24.2.0 <25" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}
